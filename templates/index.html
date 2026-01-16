@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iris Flower Prediction</title>
+</head>
+<body>
+    <h2>Iris Flower Classification (MLP)</h2>
+
+    <form method="POST">
+        Sepal Length: <input type="text" name="sepal_length" required><br><br>
+        Sepal Width: <input type="text" name="sepal_width" required><br><br>
+        Petal Length: <input type="text" name="petal_length" required><br><br>
+        Petal Width: <input type="text" name="petal_width" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+        <h3>Predicted Iris Class: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>
